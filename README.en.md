@@ -1,6 +1,6 @@
 # Warband charge formula
 
-[中文](README.md) · **English** · [Demo video](https://github.com/Fldicoahkiin/warband-charge-formula/releases) · [Formula reference](docs/formula.md) · [Guide for AI agents](AGENTS.md)
+[中文](README.md) · **English** · [Demo video](https://www.bilibili.com/video/BV1Sk2JzME8a/) · [Formula reference](docs/formula.md) · [Guide for AI agents](AGENTS.md)
 
 In Mount & Blade: Warband a horse loses speed when it knocks someone down. How much is hard-coded in the engine: **only the horse's charge and the rider's riding skill count, speed does not, and at most 70% is kept**. This plugin replaces that rule with a formula you write yourself, using charge, relative speed and riding.
 
@@ -20,6 +20,8 @@ keep   = energy > cost ? sqrt(1 - cost / energy) : 0
 Save the file and the next hit uses it. No restart.
 
 ![The same charger rides through a file of infantry at full speed. Left, the original formula: speed drops with every hit. Right, the formula above: about as many men go down and the speed holds](docs/assets/compare.webp)
+
+This is the opening of the [demo video](https://www.bilibili.com/video/BV1Sk2JzME8a/) (in Chinese). The original file is on the [releases page](https://github.com/Fldicoahkiin/warband-charge-formula/releases).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/keep-en-dark.svg">

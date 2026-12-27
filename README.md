@@ -1,6 +1,6 @@
 # 战团坐骑冲撞公式
 
-**中文** · [English](README.en.md) · [演示视频](https://github.com/Fldicoahkiin/warband-charge-formula/releases) · [公式参考](docs/formula.md) · [给 AI 的说明](AGENTS.md)
+**中文** · [English](README.en.md) · [演示视频](https://www.bilibili.com/video/BV1Sk2JzME8a/) · [公式参考](docs/formula.md) · [给 AI 的说明](AGENTS.md)
 
 《骑马与砍杀：战团》里，坐骑撞倒一个人会掉速，掉多少由引擎写死：**只看冲撞和骑术，不看速度，最多保留 70%**。这个插件把它换成你自己写的公式，冲撞、相对速度、骑术都可以用。
 
@@ -19,6 +19,8 @@ keep   = energy > cost ? sqrt(1 - cost / energy) : 0
 保存后下一次撞击就生效，不用重启游戏。
 
 ![同一匹战马全速撞过一列步兵：左边原版公式，速度一路往下掉；右边用上面的公式，撞倒的人差不多，速度基本保持](docs/assets/compare.webp)
+
+上面是[演示视频](https://www.bilibili.com/video/BV1Sk2JzME8a/)的开头，原片可以在[发布页](https://github.com/Fldicoahkiin/warband-charge-formula/releases)下载。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/keep-zh-dark.svg">

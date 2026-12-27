@@ -1,0 +1,18 @@
+{
+  "version": 6,
+  "configurePresets": [
+    { "name": "win-x64", "generator": "Visual Studio 17 2022", "architecture": "x64", "binaryDir": "${sourceDir}/build/x64" },
+    { "name": "win-x86", "generator": "Visual Studio 17 2022", "architecture": "Win32", "binaryDir": "${sourceDir}/build/x86" },
+    { "name": "dev", "binaryDir": "${sourceDir}/build/dev", "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo", "CMAKE_CXX_FLAGS": "-fsanitize=address,undefined" } }
+  ],
+  "buildPresets": [
+    { "name": "win-x64", "configurePreset": "win-x64", "configuration": "Release" },
+    { "name": "win-x86", "configurePreset": "win-x86", "configuration": "Release" },
+    { "name": "dev", "configurePreset": "dev" }
+  ],
+  "testPresets": [
+    { "name": "win-x64", "configurePreset": "win-x64", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "win-x86", "configurePreset": "win-x86", "configuration": "Release", "output": { "outputOnFailure": true } },
+    { "name": "dev", "configurePreset": "dev", "output": { "outputOnFailure": true } }
+  ]
+}
